@@ -108,14 +108,6 @@ python train_qwen_cls.py \
 
 `train_lora_cls.py` and `train_qlora_4bit.py` are earlier simplified scripts retained for reference; they do not reproduce the exact reported metrics and should not be used as the primary reproduction path.
 
-## 8. Acknowledgements
-
-感谢以下模型与工具对本项目的支持：
-
-- 感谢 DeepSeek 在本项目的数据分析、代码实现与论文修改过程中提供的协助。
-- 感谢 Qwen（通义千问）提供 Qwen2.5-3B-Instruct 基础模型，小模型与开源生态为科研提供了重要支持。
-- 感谢 Kimi 在本项目的文献梳理、思路讨论与论文修改过程中提供的协助。
-
-## 9. Notes on data leakage
+## 8. Notes on data leakage
 
 The original `data_v3` train/val/test splits (kept by the authors, not redistributed here) are isolated by enterprise and text; enterprise overlap between splits is 0, identical-text overlap is 0. Test-set precision/recall are on the keyword-enriched pool (12.13% positive), not the full-corpus prevalence.

@@ -229,9 +229,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-# ---------------------------------------------------------------------------
-# After serious training and testing, here is my daughter_BaiSui.
-# So honored to bring her to view the world.
-# 白穗，我爱白穗。
-# ---------------------------------------------------------------------------
