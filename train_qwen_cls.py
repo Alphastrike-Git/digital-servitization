@@ -212,4 +212,7 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Acknowledgements: 感谢 DeepSeek。
+# Acknowledgements:
+# - DeepSeek
+# - Qwen（通义千问）
+# - Kimi

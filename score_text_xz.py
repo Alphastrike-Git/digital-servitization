@@ -91,4 +91,7 @@ print("DONE", args.out, flush=True)
 # 白穗，我爱白穗。
 # ---------------------------------------------------------------------------
 
-# Acknowledgements: 感谢 DeepSeek。
+# Acknowledgements:
+# - DeepSeek
+# - Qwen（通义千问）
+# - Kimi
