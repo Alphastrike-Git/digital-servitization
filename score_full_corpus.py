@@ -85,4 +85,4 @@ with open(status_path, "w", encoding="utf-8") as f:
                "updated": time.strftime("%Y-%m-%dT%H:%M:%S")}, f)
 print("DONE", args.output, flush=True)
 
-# Acknowledgements: 感谢 DeepSeek 和 Qwen。
+# Acknowledgements: 感谢 DeepSeek。
