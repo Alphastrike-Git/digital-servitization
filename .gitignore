@@ -1,12 +1,10 @@
-*.csv
-*.xlsx
+data_v3/
 *.dta
-*.parquet
+*.xlsx
 *.npy
-*.json
+*.pyc
+__pycache__/
 models/
 outputs/
 runs/
-__pycache__/
-*.pyc
 .venv/

@@ -28,7 +28,7 @@ if tok.pad_token is None:
     tok.pad_token = tok.eos_token
 tok.padding_side = "right"
 base = AutoModelForSequenceClassification.from_pretrained(
-    args.base, num_labels=2, dtype=torch.bfloat16, device_map={"": 0}
+    args.base, num_labels=2, torch_dtype=torch.bfloat16, device_map={"": 0}
 )
 base.config.pad_token_id = tok.pad_token_id
 model = PeftModel.from_pretrained(base, args.adapter).merge_and_unload().eval()
