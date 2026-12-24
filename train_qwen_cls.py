@@ -213,6 +213,6 @@ if __name__ == "__main__":
     main()
 
 # Acknowledgements:
-# - DeepSeek
-# - Qwen（通义千问）
-# - Kimi
+# 感谢 DeepSeek 在数据分析、代码实现与论文修改过程中提供的协助。
+# 感谢 Qwen（通义千问）提供 Qwen2.5-3B-Instruct 基础模型，小模型与开源生态为科研提供了重要支持。
+# 感谢 Kimi 在文献梳理、思路讨论与论文修改过程中提供的协助。
